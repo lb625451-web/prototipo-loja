@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="menuata">
+        
+        <h1 id="h1m">Nome da loja</h1>
+        <div class="divm"><a href="#modafemi">Moda feminina</a></div>
+        <div class="divm"><a href="#modamas">Moda masculina</a></div>
+        <div class="divm"><a href="#loca">Localização</a></div>
+        <div class="divm"><a href="#inf">Informação</a></div>
+    </div>
+    <div id="div1">
+        <h1>Nome da loja</h1>
+
+    </div>
+   <h2>O que somos?</h2> 
+   <p>A loja nasceu com a ideia de reunir peças práticas, confortáveis e fáceis de combinar no dia a dia. Mais do que vender roupas, queremos fazer parte da rotina do bairro: escolhemos cada modelo pensando no caimento, na durabilidade e no atendimento próximo, para quem compra se sentir bem tanto no trabalho quanto nos momentos de lazer, sempre com novidades chegando e contato rápido para tirar dúvidas ou separar peças.</p>
+   <h2>Um pouco  mais sobre nós</h2>
+    <div class="divpai" id="modafemi">
+         <div class="m1">
+
+            <h1>Moda feminina</h1>
+
+        </div> 
+        <div id="zoom" onclick="this.style.display='none'">
+            <img id="img-grande" src="" alt="">
+        </div>
+         <div class="m2"> 
+            <img src="img/modelo.png" alt="" >
+            
+            <p>Modelo da roupa</p>
+
+        </div>
+         <div class="m3">
+            <img src="img/modelo.png" alt="" >
+            
+            <p>Modelo da roupa</p>
+        </div>
+         <div class="m3">
+             <img src="img/modelo.png" alt="" >
+             
+            <p>Modelo da roupa</p>
+
+
+        </div>
+
+
+    </div>
+    <div class="divpai">
+        <div class="m1" id="modamas">
+            <h1>Moda masculina</h1>
+        </div> 
+        <div class="m2">
+
+            <img src="img/modelo.png" alt="modelo" >
+
+            <p>Modelo da roupa</p>
+
+
+        </div>
+        <div class="m3">
+             <img src="img/modelo.png" alt="">
+             
+            <p>Modelo da roupa</p>
+
+
+        </div>
+         <div class="m3">
+             <img src="img/modelo.png" alt="">
+             
+            <p>Modelo da roupa</p>
+
+
+        </div>
+
+
+    </div>
+    <div class="divpai" >
+        <div class="m1" id="loca">
+            <h1>Localização</h1>
+        </div>
+
+        <div class="m2a" >
+            <ul>
+                    <li>Rua das Acácias, Nº 240 </li>
+                    <li>Bairro: Centro (próximo à Praça do Mercado)</li>
+                    <li>CEP: 46000-000 — Cidade Exemplo, BA</li>
+            </ul>
+
+        </div>
+        <div class="m3">
+            <img src="img/local.png" alt="local">
+
+        </div>
+       
+       
+
+
+    </div>
+    <div class="divpai" id="inf">
+        <div class="m1">
+            <h1>Informação</h1>
+        </div> 
+        <div class="m2">
+            <ul>
+                <h1>Horário</h1>
+                <li>Segunda a sexta: 08h30 às 18h00</li>
+                <li>Sábado: 08h30 às 13h00</li>
+                <li>Domingo e feriados: Fechado</li>
+
+
+            </ul>
+        </div>
+        <div class="m3">
+           
+            <h1>Instagram</h1>
+            <a href="https://www.instagram.com/lucas_braz.s/"><img src="img/ins.png" alt="" class="img1"></a>
+            
+
+        </div>
+        <div class="m3">
+            <ul>
+                <h1>Telefone</h1>
+                 <a href="https://wa.me/5577981660603?text=Ol%C3%A1%2C%20vi%20a%20demonstra%C3%A7%C3%A3o%20do%20site."><img src="img/1.png" alt="" class="img1"></a>
+               
+            </ul>
+        </div>    
+
+    </div>
+    <script>
+        const imagens = document.querySelectorAll(".divpai img");
+        const zoom = document.querySelector("#zoom");
+        const imgGrande = document.querySelector("#img-grande");
+
+        imagens.forEach((img) => {
+         img.addEventListener("click", () => {
+           imgGrande.src = img.src;
+           zoom.style.display = "flex";
+         });
+        });
+    </script>
+  
+
+
+
+
+
+
+    
+</body>
+</html>
