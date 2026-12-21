@@ -163,22 +163,23 @@ h2{
 .menuata {
     display: flex;
     align-items: center;
-    gap: 10px;
-    overflow-x: auto;
+    gap: 4px;
+    overflow-x: visible;
     flex-wrap: nowrap;
-    padding: 8px 12px;
+    padding: 6px 8px;
     scrollbar-width: none;
+    justify-content: space-between;
   }
     .menuata::-webkit-scrollbar {
     display: none;
   }
     .divm {
-  flex: 0 0 auto;
+  flex: 0 1 auto;
 }
 
 .divm a {
   white-space: nowrap;
-  font-size: 0.85rem;
+  font-size: 0.72rem;
 }
   
 }
